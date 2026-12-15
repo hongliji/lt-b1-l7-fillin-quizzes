@@ -3,7 +3,7 @@ import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
   output: 'static',
-  base: '/yoyo-study-games',
+  base: '/lt-b1-l7-fillin-quizzes',
   vite: {
     plugins: [tailwindcss()],
   },
